@@ -26,11 +26,25 @@ A proof of concept implementation of [VNC-over-multicast](https://github.com/bk1
 
 <dl>
 <dt>Difficulty</dt><dd>8 (of 10)</dd>
-<dt>Importance</dt><dd>6 (of 10)</dd>
+<dt>Importance</dt><dd>5 (of 10)</dd>
 <dt>Potential mentors</dt><dd>@bk138</dd>
 <dt>Experience needed</dt><dd>some decent knowledge of C, Unix Network Programming/dd>
 <dt>See also</dt><dd>https://github.com/bk138/libvncserver, http://edoc.hu-berlin.de/master/beier-christian-2011-07-19/PDF/beier.pdf</dd>
 </dl>
+
+
+# Java Bindings
+
+A nice and straightforward project that would allow using LibVNC in Java/(Android!) applications much more easily. This includes reading up about the fundamentals of JNI, checking the automation utilities that exist out there, and finally creating Java bindings for LibVNC[Server|Client].
+
+<dl>
+<dt>Difficulty</dt><dd>4 (of 10)</dd>
+<dt>Importance</dt><dd>6 (of 10)</dd>
+<dt>Potential mentors</dt><dd>@bk138</dd>
+<dt>Experience needed</dt><dd>Java, C, JNI</dd>
+<dt>See also</dt><dd></dd>
+</dl>
+
 
 # foobar project
 
