@@ -15,6 +15,23 @@ There has been [some work](https://github.com/LibVNC/libvncserver/compare/master
 <dt>See also</dt><dd>https://sourceforge.net/projects/vencrypt/</dd>
 </dl>
 
+# Finalise MulticastVNC
+
+A proof of concept implementation of [VNC-over-multicast](https://github.com/bk138/libvncserver/blob/multicastvnc/MulticastVNCProto.txt) [exists](https://github.com/bk138/libvncserver) and awaits integration into our upstream source tree since a while. Some things on the [TODO list](https://github.com/bk138/libvncserver/blob/multicastvnc/TODO.multicast) are:
+
+- [ ] Implement Multicast vs Unicast statistics inside LibVNC
+- [ ] Implement a server-push mechanism.
+- [ ] Implement additional encodings.
+- [ ] Inspect some possible error corner cases.
+
+<dl>
+<dt>Difficulty</dt><dd>8 (of 10)</dd>
+<dt>Importance</dt><dd>6 (of 10)</dd>
+<dt>Potential mentors</dt><dd>@bk138</dd>
+<dt>Experience needed</dt><dd>some decent knowledge of C, Unix Network Programming/dd>
+<dt>See also</dt><dd>https://github.com/bk138/libvncserver, http://edoc.hu-berlin.de/master/beier-christian-2011-07-19/PDF/beier.pdf</dd>
+</dl>
+
 # foobar project
 
 Summary
