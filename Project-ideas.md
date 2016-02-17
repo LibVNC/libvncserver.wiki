@@ -42,7 +42,7 @@ A nice and straightforward project that would allow using LibVNC in Java/(Androi
 <dt>Importance</dt><dd>6 (of 10)</dd>
 <dt>Potential mentors</dt><dd>@bk138</dd>
 <dt>Experience needed</dt><dd>Java, C, JNI</dd>
-<dt>See also</dt><dd></dd>
+<dt>See also</dt><dd>https://en.wikipedia.org/wiki/Java_Native_Interface</dd>
 </dl>
 
 
