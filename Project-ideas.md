@@ -69,3 +69,14 @@ The LibVNC[Server|Client] Python bindings will allow writing VNC servers and cli
 <dt>Experience needed</dt><dd>Python, C</dd>
 <dt>See also</dt><dd>https://wiki.python.org/moin/IntegratingPythonWithOtherLanguages</dd>
 </dl>
+
+# Project Idea Template
+## foobar project
+Summary
+<dl>
+<dt>Difficulty</dt><dd>1 (of 10)</dd>
+<dt>Importance</dt><dd>1 (of 10)</dd>
+<dt>Potential mentors</dt><dd>x@y.net</dd>
+<dt>Experience needed</dt><dd>x86 assembler, C</dd>
+<dt>See also</dt><dd></dd>
+</dl>
