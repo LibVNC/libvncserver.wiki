@@ -46,14 +46,14 @@ A nice and straightforward project that would allow using LibVNC in Java/(Androi
 </dl>
 
 
-# foobar project
+# Python Bindings
 
-Summary
+The LibVNC[Server|Client] Python bindings will allow writing VNC servers and clients in Python which currently does not have a complete library for the RFB protocol. The main target is Python 3. 
 
 <dl>
-<dt>Difficulty</dt><dd>1 (of 10)</dd>
-<dt>Importance</dt><dd>1 (of 10)</dd>
-<dt>Potential mentors</dt><dd>x@y.net</dd>
-<dt>Experience needed</dt><dd>x86 assembler, C</dd>
-<dt>See also</dt><dd></dd>
+<dt>Difficulty</dt><dd>4 (of 10)</dd>
+<dt>Importance</dt><dd>6 (of 10)</dd>
+<dt>Potential mentors</dt><dd>@bk138</dd>
+<dt>Experience needed</dt><dd>Python, C</dd>
+<dt>See also</dt><dd>https://wiki.python.org/moin/IntegratingPythonWithOtherLanguages</dd>
 </dl>
